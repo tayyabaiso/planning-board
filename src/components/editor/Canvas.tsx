@@ -1298,9 +1298,9 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 handleDuplicateElement(el.id);
                               }}
                               title="Duplicate (Ctrl+D)"
-                              className="p-1 rounded hover:bg-zinc-800 text-sky-400 hover:text-sky-300 transition-colors cursor-pointer"
+                              className="p-1 rounded hover:bg-zinc-800 text-amber-400 hover:text-amber-300 transition-colors cursor-pointer"
                             >
-                              <Copy className="w-3.5 h-3.5 text-sky-400" strokeWidth={3} />
+                              <Copy className="w-3.5 h-3.5 text-amber-400" strokeWidth={3} />
                             </button>
 
                             <button
@@ -1324,9 +1324,9 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 handleBringToFront();
                               }}
                               title="Bring to Front"
-                              className="p-1 rounded hover:bg-indigo-950/60 text-indigo-400 hover:text-indigo-300 transition-colors cursor-pointer"
+                              className="p-1 rounded hover:bg-amber-950/60 text-amber-400 hover:text-amber-300 transition-colors cursor-pointer"
                             >
-                              <BringToFront className="w-3.5 h-3.5 text-indigo-400" strokeWidth={3} />
+                              <BringToFront className="w-3.5 h-3.5 text-amber-400" strokeWidth={3} />
                             </button>
 
                             <button
@@ -1335,9 +1335,9 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 handleSendToBack();
                               }}
                               title="Send to Back"
-                              className="p-1 rounded hover:bg-indigo-950/60 text-indigo-400 hover:text-indigo-300 transition-colors cursor-pointer"
+                              className="p-1 rounded hover:bg-amber-950/60 text-amber-400 hover:text-amber-300 transition-colors cursor-pointer"
                             >
-                              <SendToBack className="w-3.5 h-3.5 text-indigo-400" strokeWidth={3} />
+                              <SendToBack className="w-3.5 h-3.5 text-amber-400" strokeWidth={3} />
                             </button>
                           </div>
                         )}
@@ -1407,7 +1407,7 @@ export const Canvas: React.FC<CanvasProps> = ({
                                   setEditingShapeId(null);
                                 }
                               }}
-                              className="w-full bg-zinc-950/95 text-white font-bold text-center text-xs border-2 border-violet-500 rounded-md px-1.5 py-1 focus:outline-none shadow-2xl"
+                              className="w-full bg-zinc-950/95 text-white font-bold text-center text-xs border-2 border-amber-500 rounded-md px-1.5 py-1 focus:outline-none shadow-2xl"
                             />
                           </div>
                         )}
@@ -1454,7 +1454,7 @@ export const Canvas: React.FC<CanvasProps> = ({
                         {/* Resize Corner Handle */}
                         {isSelected && !el.locked && (
                           <div
-                            className="absolute -right-1.5 -bottom-1.5 w-3.5 h-3.5 bg-white border-2 border-indigo-500 rounded-full cursor-nwse-resize z-[10000] shadow-sm pointer-events-auto"
+                            className="absolute -right-1.5 -bottom-1.5 w-3.5 h-3.5 bg-white border-2 border-amber-500 rounded-full cursor-nwse-resize z-[10000] shadow-sm pointer-events-auto"
                             onMouseDown={(e) => e.stopPropagation()}
                             onPointerDown={(e) => {
                               e.stopPropagation();
@@ -1506,8 +1506,8 @@ export const Canvas: React.FC<CanvasProps> = ({
                               }}
                               className={`w-5 h-5 rounded-full border-2 flex items-center justify-center cursor-crosshair pointer-events-auto transition-all shadow-md ${
                                 connectingFromNodeId === el.id || connectionDrag?.fromId === el.id
-                                  ? 'bg-violet-500 border-white ring-4 ring-violet-400/60 animate-anchor-pulse scale-125'
-                                  : 'bg-zinc-950 border-violet-400 hover:bg-violet-600 hover:scale-130 text-violet-300 hover:text-white'
+                                  ? 'bg-amber-500 border-white ring-4 ring-amber-400/60 animate-anchor-pulse scale-125'
+                                  : 'bg-zinc-950 border-amber-400 hover:bg-amber-500 hover:scale-130 text-amber-300 hover:text-zinc-950'
                               }`}
                             >
                               <span className="text-[10px] font-black leading-none">+</span>
@@ -1545,8 +1545,8 @@ export const Canvas: React.FC<CanvasProps> = ({
                               }}
                               className={`w-5 h-5 rounded-full border-2 flex items-center justify-center cursor-crosshair pointer-events-auto transition-all shadow-md ${
                                 connectingFromNodeId === el.id || connectionDrag?.fromId === el.id
-                                  ? 'bg-violet-500 border-white ring-4 ring-violet-400/60 animate-anchor-pulse scale-125'
-                                  : 'bg-zinc-950 border-violet-400 hover:bg-violet-600 hover:scale-130 text-violet-300 hover:text-white'
+                                  ? 'bg-amber-500 border-white ring-4 ring-amber-400/60 animate-anchor-pulse scale-125'
+                                  : 'bg-zinc-950 border-amber-400 hover:bg-amber-500 hover:scale-130 text-amber-300 hover:text-zinc-950'
                               }`}
                             >
                               <span className="text-[10px] font-black leading-none">+</span>
@@ -1584,8 +1584,8 @@ export const Canvas: React.FC<CanvasProps> = ({
                               }}
                               className={`w-5 h-5 rounded-full border-2 flex items-center justify-center cursor-crosshair pointer-events-auto transition-all shadow-md ${
                                 connectingFromNodeId === el.id || connectionDrag?.fromId === el.id
-                                  ? 'bg-violet-500 border-white ring-4 ring-violet-400/60 animate-anchor-pulse scale-125'
-                                  : 'bg-zinc-950 border-violet-400 hover:bg-violet-600 hover:scale-130 text-violet-300 hover:text-white'
+                                  ? 'bg-amber-500 border-white ring-4 ring-amber-400/60 animate-anchor-pulse scale-125'
+                                  : 'bg-zinc-950 border-amber-400 hover:bg-amber-500 hover:scale-130 text-amber-300 hover:text-zinc-950'
                               }`}
                             >
                               <span className="text-[10px] font-black leading-none">+</span>
@@ -1623,8 +1623,8 @@ export const Canvas: React.FC<CanvasProps> = ({
                               }}
                               className={`w-5 h-5 rounded-full border-2 flex items-center justify-center cursor-crosshair pointer-events-auto transition-all shadow-md ${
                                 connectingFromNodeId === el.id || connectionDrag?.fromId === el.id
-                                  ? 'bg-violet-500 border-white ring-4 ring-violet-400/60 animate-anchor-pulse scale-125'
-                                  : 'bg-zinc-950 border-violet-400 hover:bg-violet-600 hover:scale-130 text-violet-300 hover:text-white'
+                                  ? 'bg-amber-500 border-white ring-4 ring-amber-400/60 animate-anchor-pulse scale-125'
+                                  : 'bg-zinc-950 border-amber-400 hover:bg-amber-500 hover:scale-130 text-amber-300 hover:text-zinc-950'
                               }`}
                             >
                               <span className="text-[10px] font-black leading-none">+</span>
@@ -1642,11 +1642,11 @@ export const Canvas: React.FC<CanvasProps> = ({
                               transform: 'translateX(-50%)',
                               zIndex: 10002,
                             }}
-                            className="flex items-center gap-1 bg-zinc-950 border border-violet-500/80 rounded-full px-2 py-0.5 shadow-2xl backdrop-blur pointer-events-auto whitespace-nowrap text-[10px] font-bold animate-in-fade"
+                            className="flex items-center gap-1 bg-zinc-950 border border-amber-500/80 rounded-full px-2 py-0.5 shadow-2xl backdrop-blur pointer-events-auto whitespace-nowrap text-[10px] font-bold animate-in-fade"
                             onClick={(e) => e.stopPropagation()}
                             onMouseDown={(e) => e.stopPropagation()}
                           >
-                            <span className="text-violet-400 font-mono hidden sm:inline">Connect:</span>
+                            <span className="text-amber-400 font-mono hidden sm:inline">Connect:</span>
                             <button
                               onClick={() =>
                                 handleQuickAddNextNode(
@@ -1657,7 +1657,7 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 )
                               }
                               title="Add and Connect Process Step to Right"
-                              className="px-1.5 py-0.5 rounded-full bg-violet-900/70 hover:bg-violet-600 text-white flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
+                              className="px-1.5 py-0.5 rounded-full bg-amber-900/70 hover:bg-amber-500 text-white hover:text-zinc-950 flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
                             >
                               <span>+ Step &rarr;</span>
                             </button>
@@ -1671,7 +1671,7 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 )
                               }
                               title="Add and Connect Process Step Below"
-                              className="px-1.5 py-0.5 rounded-full bg-violet-900/70 hover:bg-violet-600 text-white flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
+                              className="px-1.5 py-0.5 rounded-full bg-amber-900/70 hover:bg-amber-500 text-white hover:text-zinc-950 flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
                             >
                               <span>+ Step &darr;</span>
                             </button>
@@ -1685,7 +1685,7 @@ export const Canvas: React.FC<CanvasProps> = ({
                                 )
                               }
                               title="Add and Connect Decision Diamond"
-                              className="px-1.5 py-0.5 rounded-full bg-indigo-900/70 hover:bg-indigo-600 text-white flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
+                              className="px-1.5 py-0.5 rounded-full bg-yellow-900/70 hover:bg-yellow-500 text-white hover:text-zinc-950 flex items-center gap-0.5 cursor-pointer transition-colors shadow-sm"
                             >
                               <span>+ Decision 🔀</span>
                             </button>
@@ -1718,10 +1718,10 @@ export const Canvas: React.FC<CanvasProps> = ({
                   setIsFlowchartPanelOpen(true);
                   onSelectTool('flowchart');
                 }}
-                className="fixed left-4 top-20 z-40 px-3 py-2 rounded-xl bg-zinc-950/95 border border-violet-500/60 shadow-xl backdrop-blur flex items-center gap-2 text-xs font-bold text-violet-300 hover:bg-violet-950/60 hover:text-white hover:scale-105 transition-all cursor-pointer"
+                className="fixed left-4 top-20 z-40 px-3 py-2 rounded-xl bg-zinc-950/95 border border-amber-500/60 shadow-xl backdrop-blur flex items-center gap-2 text-xs font-bold text-amber-300 hover:bg-amber-950/60 hover:text-white hover:scale-105 transition-all cursor-pointer"
                 title="Open Flowchart Shapes Palette (F)"
               >
-                <Workflow className="w-4 h-4 text-violet-400" />
+                <Workflow className="w-4 h-4 text-amber-400" />
                 <span>Flowchart Shapes</span>
               </button>
             )}
@@ -1768,7 +1768,7 @@ export const Canvas: React.FC<CanvasProps> = ({
               onSelectTool('flowchart');
               setIsFlowchartPanelOpen(true);
             }}
-            className="cursor-pointer hover:bg-zinc-800 text-violet-400"
+            className="cursor-pointer hover:bg-zinc-800 text-amber-400"
           >
             <Workflow className="w-4 h-4 mr-2" /> Flowchart Palette
             <ContextMenuShortcut>F</ContextMenuShortcut>
@@ -1785,7 +1785,7 @@ export const Canvas: React.FC<CanvasProps> = ({
             disabled={!selectedElementId}
             className="cursor-pointer hover:bg-zinc-800"
           >
-            <BringToFront className="w-4 h-4 mr-2 text-indigo-400" /> Bring to Front
+            <BringToFront className="w-4 h-4 mr-2 text-amber-400" /> Bring to Front
           </ContextMenuItem>
           <ContextMenuItem
             onClick={() => {
@@ -1796,7 +1796,7 @@ export const Canvas: React.FC<CanvasProps> = ({
             disabled={!selectedElementId}
             className="cursor-pointer hover:bg-zinc-800"
           >
-            <SendToBack className="w-4 h-4 mr-2 text-indigo-400" /> Send to Back
+            <SendToBack className="w-4 h-4 mr-2 text-amber-400" /> Send to Back
           </ContextMenuItem>
 
           <ContextMenuSeparator className="bg-zinc-800" />
@@ -1810,7 +1810,7 @@ export const Canvas: React.FC<CanvasProps> = ({
             disabled={!selectedElementId}
             className="cursor-pointer hover:bg-zinc-800"
           >
-            <Copy className="w-4 h-4 mr-2 text-sky-400" /> Duplicate
+            <Copy className="w-4 h-4 mr-2 text-amber-400" /> Duplicate
             <ContextMenuShortcut>Ctrl+D</ContextMenuShortcut>
           </ContextMenuItem>
 

@@ -141,7 +141,7 @@
   50% {
     transform: scale(1.35);
     opacity: 1;
-    box-shadow: 0 0 10px rgba(129, 140, 248, 0.9);
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.9);
   }
 }
 
